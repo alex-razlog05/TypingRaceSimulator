@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=UpgradeShopScreen
+comment1.params=
+comment1.target=UpgradeShopScreen()
+comment2.params=t\ upgradeIdx
+comment2.target=void\ applyUpgrade(Typist,\ int)
+numComments=3

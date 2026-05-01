@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=WPMGraphPanel
+comment1.params=data
+comment1.target=WPMGraphPanel(java.util.ArrayList)
+comment2.params=g
+comment2.target=void\ paintComponent(java.awt.Graphics)
+numComments=3
