@@ -16,14 +16,14 @@ TypingRaceSimulator/
 
 ## Dependencies
 
-- **Java JDK 11 or later** — required for both parts  
+- **Java JDK 11 or later** - required for both parts  
   Download: https://adoptium.net/
-- **No external libraries** — the GUI uses Java Swing, which is included in the standard JDK
-- **BlueJ (optional)** — developed using BlueJ, but can be compiled and run from the command line
+- **No external libraries** - the GUI uses Java Swing, which is included in the standard JDK
+- **BlueJ (optional)** - developed using BlueJ, but can be compiled and run from the command line
 
 ---
 
-## Part I — Terminal Version
+## Part I - Terminal Version
 
 ### What it does
 A text-based simulation of a typing race. Typists advance through a passage character by character each turn, with accuracy ratings determining whether they type correctly or slide back. Features include burnout mechanics, mistype tracking, and a configurable race setup.
@@ -43,18 +43,18 @@ java TypingRace
 
 ---
 
-## Part II — GUI Version
+## Part II - GUI Version
 
 ### What it does
 A fully interactive Swing GUI version of the simulation. Features include:
 
-- **Race configuration** — short/medium/long passages or custom text, 2–6 typists, difficulty modifiers
-- **Typist customisation** — typing style, keyboard type, symbol, colour, accessories, and sponsor
-- **Live race screen** — passage text with character-by-character progress highlighting per typist
-- **Statistics screen** — WPM, accuracy %, burnout count, accuracy delta, and side-by-side comparison view
-- **WPM graph** — line graph of WPM history across races
-- **Leaderboard** — cumulative points with badges (Option A)
-- **Sponsor & prize system** — earnings, sponsor bonuses, and upgrade shop (Option B)
+- **Race configuration** - short/medium/long passages or custom text, 2–6 typists, difficulty modifiers
+- **Typist customisation** - typing style, keyboard type, symbol, colour, accessories, and sponsor
+- **Live race screen** - passage text with character-by-character progress highlighting per typist
+- **Statistics screen** - WPM, accuracy %, burnout count, accuracy delta, and side-by-side comparison view
+- **WPM graph** - line graph of WPM history across races
+- **Leaderboard** - cumulative points with badges (Option A)
+- **Sponsor & prize system** - earnings, sponsor bonuses, and upgrade shop (Option B)
 
 ### How to run (command line)
 
@@ -117,11 +117,11 @@ java TypingRaceGUI
 
 ## Git Branching Strategy
 
-- `main` — stable, production-ready code
-- `gui-development` — all Part II GUI work developed here, merged into `main` on completion
+- `main` - stable, production-ready code
+- `gui-development` - all Part II GUI work developed here, merged into `main` on completion
 
 ---
 
 ## Author
 
-Ana Razlog — ECS414U, Queen Mary University of London
+Ana Razlog - ECS414U, Queen Mary University of London
