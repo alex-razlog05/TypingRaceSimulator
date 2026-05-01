@@ -39,7 +39,7 @@ java TypingRace
 ### How to run (BlueJ)
 1. Open BlueJ
 2. File → Open Project → select the `Part1/` folder
-3. Right-click `Main` → `void main(String[] args)` → OK
+3. Right-click `startRace` → `void main(String[] args)` → OK
 
 ---
 
